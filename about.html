@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путеводитель по osu! — Об авторе и контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Об авторе, контакты и разметка данных</h1>
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="materials.html">Материалы и медиа</a></li>
+                <li><a href="about.html">Об авторе и контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="author">
+            <h2>Контактная карточка (микроформат hCard)</h2>
+            <div class="vcard">
+                <p>
+                    <strong class="fn">Алексей Мерзляков</strong> (<span class="nickname">Tilted4499</span>)
+                </p>
+                <p class="title">Студент направления «Информационные системы и технологии»</p>
+                <p class="org">САМГТУ</p>
+                <p class="adr">
+                    <span class="locality">Новокуйбышевск</span>, <span class="country-name">Россия</span>
+                </p>
+                <p>
+                    Электронная почта: <a class="email" href="mailto:yota07@yandex.ru">yota07@yandex.ru</a>
+                </p>
+                <p>
+                    Сайт проекта: <a class="url" href="https://github.com/" target="_blank" rel="noopener">GitHub репозиторий</a>
+                </p>
+            </div>
+        </section>
+
+        <section id="recipe">
+            <h2>Рецепт идеальной разминки рук (микроформат hRecipe)</h2>
+            <article class="hrecipe">
+                <h3 class="fn">5-минутная разминка перед игровой сессией</h3>
+                <p class="summary">Лёгкий комплекс для разогрева кистей и пальцев перед картами с высоким BPM.</p>
+                <p>Время выполнения: <span class="duration">5 минут</span></p>
+                <h4>Что понадобится (ингредиенты):</h4>
+                <ul>
+                    <li class="ingredient">1 стакан тёплой воды</li>
+                    <li class="ingredient">2–3 простые карты (120–140 BPM)</li>
+                    <li class="ingredient">Ровное освещение рабочего места</li>
+                </ul>
+                <h4>Последовательность действий:</h4>
+                <ol class="instructions">
+                    <li>Сделайте 10 круговых вращений кистями в каждую сторону.</li>
+                    <li>Сыграйте одну медленную карту на точность, не торопясь.</li>
+                    <li>Постепенно переходите к привычной сложности.</li>
+                </ol>
+            </article>
+        </section>
+
+        <section id="microdata">
+            <h2>Описание объекта через микроданные HTML (Schema.org)</h2>
+            <article itemscope itemtype="https://schema.org/VideoGame">
+                <h3 itemprop="name">osu!</h3>
+                <p itemprop="description">Бесплатная ритм-игра, в которой игроки нажимают на элементы интерфейса в такт музыке.</p>
+                <ul>
+                    <li>Жанр: <span itemprop="genre">Ритм-игра</span></li>
+                    <li>Разработчик: <span itemprop="author">ppy (Dean Herbert)</span></li>
+                    <li>Платформы: <span itemprop="gamePlatform">Windows, macOS, Linux</span></li>
+                    <li>Официальный сайт: <a itemprop="url" href="https://osu.ppy.sh/" target="_blank" rel="noopener">osu.ppy.sh</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="sources">
+            <h2>Источники и материалы</h2>
+            <ul>
+                <li>Официальная вики osu!: <a href="https://osu.ppy.sh/wiki/ru/" target="_blank" rel="noopener">osu.ppy.sh/wiki/ru/</a></li>
+                <li>Учебник CSS на WebReference: <a href="https://www.webreference.com/" target="_blank" rel="noopener">webreference.com</a></li>
+                <li>Справочник веб-технологий GeeksforGeeks: <a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener">geeksforgeeks.org</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Путеводитель по osu!. Все материалы использованы в учебных целях.</p>
+    </footer>
+</body>
+</html>
